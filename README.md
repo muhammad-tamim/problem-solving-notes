@@ -1,4 +1,4 @@
-<h1 align="center">Problem Solving</h1>
+<h1 align="center">Problem Solving Notes</h1>
 
 - [1. Sheet 1 (Data type and Conditions):](#1-sheet-1-data-type-and-conditions)
   - [1.1. A - Say Hello With C++:](#11-a---say-hello-with-c)
@@ -129,6 +129,11 @@
   - [6.24. X. Problem Name: 8 Neighbors](#624-x-problem-name-8-neighbors)
   - [6.25. Y. Problem Name: Range sum query](#625-y-problem-name-range-sum-query)
   - [6.26. Z. Problem Name: Binary Search](#626-z-problem-name-binary-search)
+  - [6.27. Basic Array Operations:](#627-basic-array-operations)
+    - [6.27.1. Reverse Array Element:](#6271-reverse-array-element)
+    - [6.27.2. Insert Array Element:](#6272-insert-array-element)
+    - [6.27.3. Remove Array Element:](#6273-remove-array-element)
+    - [6.27.4. Array Concatenation:](#6274-array-concatenation)
 - [7. Contest 3:](#7-contest-3)
   - [7.1. A. Problem Name: Square or rectangle](#71-a-problem-name-square-or-rectangle)
   - [7.2. B. Problem Name: Reversing](#72-b-problem-name-reversing)
@@ -137,184 +142,190 @@
   - [7.5. E. Problem Name: Alternating Array](#75-e-problem-name-alternating-array)
   - [7.6. F. Problem Name: Front - End](#76-f-problem-name-front---end)
   - [7.7. G. Problem Name: Even Hate Odd](#77-g-problem-name-even-hate-odd)
-- [8. Sheet 4 (Strings):](#8-sheet-4-strings)
-  - [8.1. A. Problem Name: Create A New String](#81-a-problem-name-create-a-new-string)
-  - [8.2. B. Problem Name: Let's use Getline](#82-b-problem-name-lets-use-getline)
-  - [8.3. C. Problem Name: Compare](#83-c-problem-name-compare)
-  - [8.4. D. Problem Name: Strings](#84-d-problem-name-strings)
-  - [8.5. E. Problem Name: Count](#85-e-problem-name-count)
-  - [8.6. F. Problem Name: Way Too Long Words](#86-f-problem-name-way-too-long-words)
-  - [8.7. G. Problem Name: Conversion](#87-g-problem-name-conversion)
-  - [8.8. H. Problem Name: Good or Bad](#88-h-problem-name-good-or-bad)
-  - [8.9. I. Problem Name: Palindrome](#89-i-problem-name-palindrome)
-  - [8.10. J. Problem Name: Count Letters](#810-j-problem-name-count-letters)
-  - [8.11. K. Problem Name: I Love strings](#811-k-problem-name-i-love-strings)
-  - [8.12. L. Problem Name: String Functions](#812-l-problem-name-string-functions)
-  - [8.13. M. Problem Name: Subsequence String](#813-m-problem-name-subsequence-string)
-  - [8.14. N. Problem Name: Max Subsequence](#814-n-problem-name-max-subsequence)
-  - [8.15. O. Problem Name: Sort String](#815-o-problem-name-sort-string)
-  - [8.16. P. Problem Name: Count Words](#816-p-problem-name-count-words)
-  - [8.17. Q. Problem Name: Reverse Words](#817-q-problem-name-reverse-words)
-  - [8.18. R. Problem Name: String Score](#818-r-problem-name-string-score)
-  - [8.19. S. Problem Name: Max Split](#819-s-problem-name-max-split)
-  - [8.20. T. Problem Name: URL](#820-t-problem-name-url)
-  - [8.21. U. Problem Name: New Words](#821-u-problem-name-new-words)
-  - [8.22. V. Problem Name: Replace Word](#822-v-problem-name-replace-word)
-  - [8.23. W. Problem Name: Encrypt \& Decrypt Message](#823-w-problem-name-encrypt--decrypt-message)
-  - [8.24. X. Problem Name: Comparison](#824-x-problem-name-comparison)
-  - [8.25. Y. Problem Name: Min Cost String](#825-y-problem-name-min-cost-string)
-  - [8.26. Z. Problem Name: Clean Code](#826-z-problem-name-clean-code)
-- [9. Sheet 5 (Functions):](#9-sheet-5-functions)
-  - [9.1. A. Problem Name: Add](#91-a-problem-name-add)
-  - [9.2. B. Problem Name: Print](#92-b-problem-name-print)
-  - [9.3. C. Problem Name: Wonderful Number](#93-c-problem-name-wonderful-number)
-  - [9.4. D. Problem Name: Prime Function](#94-d-problem-name-prime-function)
-  - [9.5. E. Problem Name: Swap](#95-e-problem-name-swap)
-  - [9.6. F. Problem Name: Equation](#96-f-problem-name-equation)
-  - [9.7. G. Problem Name: Max and MIN](#97-g-problem-name-max-and-min)
-  - [9.8. H. Problem Name: N Times](#98-h-problem-name-n-times)
-  - [9.9. I. Problem Name: Swapping With Matrix](#99-i-problem-name-swapping-with-matrix)
-  - [9.10. J. Problem Name: Average](#910-j-problem-name-average)
-  - [9.11. K. Problem Name: Shift Right](#911-k-problem-name-shift-right)
-  - [9.12. L. Problem Name: New Array](#912-l-problem-name-new-array)
-  - [9.13. M. Problem Name: Distinct Numbers](#913-m-problem-name-distinct-numbers)
-  - [9.14. N. Problem Name: Shift Zeros](#914-n-problem-name-shift-zeros)
-  - [9.15. O. Problem Name: Five in One](#915-o-problem-name-five-in-one)
-- [10. Sheet 6 (Math - Geometry):](#10-sheet-6-math---geometry)
-  - [10.1. A. Problem Name: Power Of Two](#101-a-problem-name-power-of-two)
-  - [10.2. B. Problem Name: Prime checking](#102-b-problem-name-prime-checking)
-  - [10.3. C. Problem Name: Sum of Range](#103-c-problem-name-sum-of-range)
-  - [10.4. D. Problem Name: Xor](#104-d-problem-name-xor)
-  - [10.5. E. Problem Name: Maximum Distinct Numbers](#105-e-problem-name-maximum-distinct-numbers)
-  - [10.6. F. Problem Name: Multiplication of Matrices](#106-f-problem-name-multiplication-of-matrices)
-  - [10.7. G. Problem Name: Summation of its divisors](#107-g-problem-name-summation-of-its-divisors)
-  - [10.8. H. Problem Name: GCD](#108-h-problem-name-gcd)
-  - [10.9. I. Problem Name: Divisability](#109-i-problem-name-divisability)
-  - [10.10. J. Problem Name: Prime Factors](#1010-j-problem-name-prime-factors)
-  - [10.11. K. Problem Name: Combination and Permutation](#1011-k-problem-name-combination-and-permutation)
-  - [10.12. L. Problem Name: Pascal Triangle](#1012-l-problem-name-pascal-triangle)
-  - [10.13. M. Problem Name: Divisible](#1013-m-problem-name-divisible)
-  - [10.14. N. Problem Name: Convert to Base](#1014-n-problem-name-convert-to-base)
-  - [10.15. O. Problem Name: Big Add and Multiply](#1015-o-problem-name-big-add-and-multiply)
-  - [10.16. P. Problem Name: Factorial Digits](#1016-p-problem-name-factorial-digits)
-  - [10.17. Q. Problem Name: Product](#1017-q-problem-name-product)
-  - [10.18. R. Problem Name: Distance points](#1018-r-problem-name-distance-points)
-  - [10.19. S. Problem Name: Is Triangle](#1019-s-problem-name-is-triangle)
-  - [10.20. T. Problem Name: Circle Task](#1020-t-problem-name-circle-task)
-  - [10.21. U. Problem Name: Straight Line](#1021-u-problem-name-straight-line)
-  - [10.22. V. Problem Name: Two Lines](#1022-v-problem-name-two-lines)
-  - [10.23. W. Problem Name: Circles](#1023-w-problem-name-circles)
-  - [10.24. X. Problem Name: Rectangle](#1024-x-problem-name-rectangle)
-  - [10.25. Y. Problem Name: Common Area](#1025-y-problem-name-common-area)
-  - [10.26. Z. Problem Name: Geometry Test](#1026-z-problem-name-geometry-test)
-- [11. Sheet 7 (Recursion):](#11-sheet-7-recursion)
-  - [11.1. A. Problem Name: Print Recursion](#111-a-problem-name-print-recursion)
-  - [11.2. B. Problem Name: Print from 1 to N](#112-b-problem-name-print-from-1-to-n)
-  - [11.3. C. Problem Name: Print from N to 1](#113-c-problem-name-print-from-n-to-1)
-  - [11.4. D. Problem Name: Print Digits using Recursion](#114-d-problem-name-print-digits-using-recursion)
-  - [11.5. E. Problem Name: Base Converssion](#115-e-problem-name-base-converssion)
-  - [11.6. F. Problem Name: Print Even Indices](#116-f-problem-name-print-even-indices)
-  - [11.7. G. Problem Name: Pyramid](#117-g-problem-name-pyramid)
-  - [11.8. H. Problem Name: Inverted Pyramid](#118-h-problem-name-inverted-pyramid)
-  - [11.9. I. Problem Name: Count Vowels](#119-i-problem-name-count-vowels)
-  - [11.10. J. Problem Name: Factorial](#1110-j-problem-name-factorial)
-  - [11.11. K. Problem Name: Max Number](#1111-k-problem-name-max-number)
-  - [11.12. L. Problem Name: Summation](#1112-l-problem-name-summation)
-  - [11.13. M. Problem Name: Suffix Sum](#1113-m-problem-name-suffix-sum)
-  - [11.14. N. Problem Name: Sum of a Matrix](#1114-n-problem-name-sum-of-a-matrix)
-  - [11.15. O. Problem Name: Fibonacci](#1115-o-problem-name-fibonacci)
-  - [11.16. P. Problem Name: Log2](#1116-p-problem-name-log2)
-  - [11.17. Q. Problem Name: 3n + 1 sequence](#1117-q-problem-name-3n--1-sequence)
-  - [11.18. R. Problem Name: Palindrome Array](#1118-r-problem-name-palindrome-array)
-  - [11.19. S. Problem Name: Array Average](#1119-s-problem-name-array-average)
-  - [11.20. T. Problem Name: Combination](#1120-t-problem-name-combination)
-  - [11.21. U. Problem Name: Knapsack](#1121-u-problem-name-knapsack)
-  - [11.22. V. Problem Name: Creating Expression1](#1122-v-problem-name-creating-expression1)
-  - [11.23. W. Problem Name: Reach Value](#1123-w-problem-name-reach-value)
-  - [11.24. X. Problem Name: The maximum path-sum](#1124-x-problem-name-the-maximum-path-sum)
-  - [11.25. Y. Problem Name: Number of Ways](#1125-y-problem-name-number-of-ways)
-  - [11.26. Z. Problem Name: Left Max](#1126-z-problem-name-left-max)
-- [12. Sheet 8 (General easy):](#12-sheet-8-general-easy)
-  - [12.1. A Palindromes Replace:](#121-a-palindromes-replace)
-  - [12.2. B Watermelon:](#122-b-watermelon)
-  - [12.3. C Koko And The Transformation:](#123-c-koko-and-the-transformation)
-  - [12.4. D Bear and Big Brother:](#124-d-bear-and-big-brother)
-  - [12.5. E George and Accommodation:](#125-e-george-and-accommodation)
-  - [12.6. F Fox And Snake:](#126-f-fox-and-snake)
-  - [12.7. G Magnets:](#127-g-magnets)
-  - [12.8. H Presents:](#128-h-presents)
-  - [12.9. I Colorful Stones (Simplified Edition)1:](#129-i-colorful-stones-simplified-edition1)
-  - [12.10. J Lucky Division:](#1210-j-lucky-division)
-  - [12.11. K Prime Fibonacci:](#1211-k-prime-fibonacci)
-  - [12.12. L Sereja and Dima:](#1212-l-sereja-and-dima)
-  - [12.13. M The New Year: Meeting Friends:](#1213-m-the-new-year-meeting-friends)
-  - [12.14. N Cakeminator:](#1214-n-cakeminator)
-  - [12.15. O Free Ice Cream:](#1215-o-free-ice-cream)
-  - [12.16. P Police Recruits:](#1216-p-police-recruits)
-  - [12.17. Q Night at the Museum:](#1217-q-night-at-the-museum)
-  - [12.18. R Arrival of the General:](#1218-r-arrival-of-the-general)
-  - [12.19. S Good Number:](#1219-s-good-number)
-  - [12.20. T Helpful Maths:](#1220-t-helpful-maths)
-  - [12.21. U Ilya and Bank Account1:](#1221-u-ilya-and-bank-account1)
-  - [12.22. V Is it rated:](#1222-v-is-it-rated)
-  - [12.23. W Mahmoud and Longest Uncommon Subsequence:](#1223-w-mahmoud-and-longest-uncommon-subsequence)
-  - [12.24. X Panoramix's Prediction:](#1224-x-panoramixs-prediction)
-  - [12.25. Y Team Olympiad:](#1225-y-team-olympiad)
-  - [12.26. Z Decoding:](#1226-z-decoding)
-- [13. Sheet 9 (General medium):](#13-sheet-9-general-medium)
-  - [13.1. A. Problem Name: Drawing Task](#131-a-problem-name-drawing-task)
-  - [13.2. B. Problem Name: Arpa’s hard exam and Mehrdad’s naive cheat](#132-b-problem-name-arpas-hard-exam-and-mehrdads-naive-cheat)
-  - [13.3. C. Problem Name: Dragons1](#133-c-problem-name-dragons1)
-  - [13.4. D. Problem Name: Juicer](#134-d-problem-name-juicer)
-  - [13.5. E. Problem Name: Keyboard](#135-e-problem-name-keyboard)
-  - [13.6. F. Problem Name: Puzzles1](#136-f-problem-name-puzzles1)
-  - [13.7. G. Problem Name: Twins1](#137-g-problem-name-twins1)
-  - [13.8. H. Problem Name: Launch of Collider](#138-h-problem-name-launch-of-collider)
-  - [13.9. I. Problem Name: Lineland Mail](#139-i-problem-name-lineland-mail)
-  - [13.10. J. Problem Name: Shaass and Oskols1](#1310-j-problem-name-shaass-and-oskols1)
-  - [13.11. K. Problem Name: Stars Drawing (Easy Edition)](#1311-k-problem-name-stars-drawing-easy-edition)
-  - [13.12. L. Problem Name: Announcement !](#1312-l-problem-name-announcement-)
-  - [13.13. M. Problem Name: !Palindromes](#1313-m-problem-name-palindromes)
-  - [13.14. N. Problem Name: Pumbaa And Apples](#1314-n-problem-name-pumbaa-and-apples)
-  - [13.15. O. Problem Name: Yaroslav and Permutations1](#1315-o-problem-name-yaroslav-and-permutations1)
-  - [13.16. P. Problem Name: Calculating Function](#1316-p-problem-name-calculating-function)
-  - [13.17. Q. Problem Name: Dreamoon and Stairs](#1317-q-problem-name-dreamoon-and-stairs)
-  - [13.18. R. Problem Name: Ksenia and Pan Scales](#1318-r-problem-name-ksenia-and-pan-scales)
-  - [13.19. S. Problem Name: Mahmoud and a Triangle](#1319-s-problem-name-mahmoud-and-a-triangle)
-  - [13.20. T. Problem Name: Olesya and Rodion](#1320-t-problem-name-olesya-and-rodion)
-  - [13.21. U. Problem Name: T-primes1](#1321-u-problem-name-t-primes1)
-  - [13.22. V. Problem Name: Balanced Rating Changes](#1322-v-problem-name-balanced-rating-changes)
-  - [13.23. W. Problem Name: Football1](#1323-w-problem-name-football1)
-  - [13.24. X. Problem Name: Mountain Scenery1](#1324-x-problem-name-mountain-scenery1)
-  - [13.25. Y. Problem Name: Polo the Penguin and Segments 1](#1325-y-problem-name-polo-the-penguin-and-segments-1)
-  - [13.26. Z. Problem Name: Fraction](#1326-z-problem-name-fraction)
-- [14. Sheet 10 (General Hard):](#14-sheet-10-general-hard)
-  - [14.1. A. Problem Name: Palindromes Replace](#141-a-problem-name-palindromes-replace)
-  - [14.2. B. Problem Name: Delete from the Left](#142-b-problem-name-delete-from-the-left)
-  - [14.3. C. Problem Name: Koko And The Transformation](#143-c-problem-name-koko-and-the-transformation)
-  - [14.4. D. Problem Name: Hussien and Strings](#144-d-problem-name-hussien-and-strings)
-  - [14.5. E. Problem Name: Construct The Sum](#145-e-problem-name-construct-the-sum)
-  - [14.6. F. Problem Name: Marks](#146-f-problem-name-marks)
-  - [14.7. G. Problem Name: Smallest Product](#147-g-problem-name-smallest-product)
-  - [14.8. H. Problem Name: Chewbaсca and Number](#148-h-problem-name-chewbaсca-and-number)
-  - [14.9. I. Problem Name: Coins1](#149-i-problem-name-coins1)
-  - [14.10. J. Problem Name: Help Vasilisa the Wise 21](#1410-j-problem-name-help-vasilisa-the-wise-21)
-  - [14.11. K. Problem Name: Snacktower](#1411-k-problem-name-snacktower)
-  - [14.12. L. Problem Name: Two Squares](#1412-l-problem-name-two-squares)
-  - [14.13. M. Problem Name: Postcard](#1413-m-problem-name-postcard)
-  - [14.14. N. Problem Name: Katryoshka](#1414-n-problem-name-katryoshka)
-  - [14.15. O. Problem Name: Help Koko](#1415-o-problem-name-help-koko)
-  - [14.16. P. Problem Name: No Time for Dragons](#1416-p-problem-name-no-time-for-dragons)
-  - [14.17. Q. Problem Name: Bulbs](#1417-q-problem-name-bulbs)
-  - [14.18. R. Problem Name: Cut Ribbon](#1418-r-problem-name-cut-ribbon)
-  - [14.19. S. Problem Name: DZY Loves Chessboard](#1419-s-problem-name-dzy-loves-chessboard)
-  - [14.20. T. Problem Name: Easter Eggs1](#1420-t-problem-name-easter-eggs1)
-  - [14.21. U. Problem Name: From S To T](#1421-u-problem-name-from-s-to-t)
-  - [14.22. V. Problem Name: New Password](#1422-v-problem-name-new-password)
-  - [14.23. W. Problem Name: Hussien and Arrays 2](#1423-w-problem-name-hussien-and-arrays-2)
-  - [14.24. X. Problem Name: Strange Addition1](#1424-x-problem-name-strange-addition1)
-  - [14.25. Y. Problem Name: Spiral](#1425-y-problem-name-spiral)
-  - [14.26. Z. Problem Name: Triangle1](#1426-z-problem-name-triangle1)
+- [8. Basic String Operations:](#8-basic-string-operations)
+    - [8.0.1. Length of a string:](#801-length-of-a-string)
+    - [8.0.2. String Copy:](#802-string-copy)
+    - [8.0.3. String Lexicographical Comparison:](#803-string-lexicographical-comparison)
+    - [8.0.4. String Concatenation:](#804-string-concatenation)
+    - [8.0.5. Counting or Frequency String:](#805-counting-or-frequency-string)
+- [9. Sheet 4 (Strings):](#9-sheet-4-strings)
+  - [9.1. A. Problem Name: Create A New String](#91-a-problem-name-create-a-new-string)
+  - [9.2. B. Problem Name: Let's use Getline](#92-b-problem-name-lets-use-getline)
+  - [9.3. C. Problem Name: Compare](#93-c-problem-name-compare)
+  - [9.4. D. Problem Name: Strings](#94-d-problem-name-strings)
+  - [9.5. E. Problem Name: Count](#95-e-problem-name-count)
+  - [9.6. F. Problem Name: Way Too Long Words](#96-f-problem-name-way-too-long-words)
+  - [9.7. G. Problem Name: Conversion](#97-g-problem-name-conversion)
+  - [9.8. H. Problem Name: Good or Bad](#98-h-problem-name-good-or-bad)
+  - [9.9. I. Problem Name: Palindrome](#99-i-problem-name-palindrome)
+  - [9.10. J. Problem Name: Count Letters](#910-j-problem-name-count-letters)
+  - [9.11. K. Problem Name: I Love strings](#911-k-problem-name-i-love-strings)
+  - [9.12. L. Problem Name: String Functions](#912-l-problem-name-string-functions)
+  - [9.13. M. Problem Name: Subsequence String](#913-m-problem-name-subsequence-string)
+  - [9.14. N. Problem Name: Max Subsequence](#914-n-problem-name-max-subsequence)
+  - [9.15. O. Problem Name: Sort String](#915-o-problem-name-sort-string)
+  - [9.16. P. Problem Name: Count Words](#916-p-problem-name-count-words)
+  - [9.17. Q. Problem Name: Reverse Words](#917-q-problem-name-reverse-words)
+  - [9.18. R. Problem Name: String Score](#918-r-problem-name-string-score)
+  - [9.19. S. Problem Name: Max Split](#919-s-problem-name-max-split)
+  - [9.20. T. Problem Name: URL](#920-t-problem-name-url)
+  - [9.21. U. Problem Name: New Words](#921-u-problem-name-new-words)
+  - [9.22. V. Problem Name: Replace Word](#922-v-problem-name-replace-word)
+  - [9.23. W. Problem Name: Encrypt \& Decrypt Message](#923-w-problem-name-encrypt--decrypt-message)
+  - [9.24. X. Problem Name: Comparison](#924-x-problem-name-comparison)
+  - [9.25. Y. Problem Name: Min Cost String](#925-y-problem-name-min-cost-string)
+  - [9.26. Z. Problem Name: Clean Code](#926-z-problem-name-clean-code)
+- [10. Sheet 5 (Functions):](#10-sheet-5-functions)
+  - [10.1. A. Problem Name: Add](#101-a-problem-name-add)
+  - [10.2. B. Problem Name: Print](#102-b-problem-name-print)
+  - [10.3. C. Problem Name: Wonderful Number](#103-c-problem-name-wonderful-number)
+  - [10.4. D. Problem Name: Prime Function](#104-d-problem-name-prime-function)
+  - [10.5. E. Problem Name: Swap](#105-e-problem-name-swap)
+  - [10.6. F. Problem Name: Equation](#106-f-problem-name-equation)
+  - [10.7. G. Problem Name: Max and MIN](#107-g-problem-name-max-and-min)
+  - [10.8. H. Problem Name: N Times](#108-h-problem-name-n-times)
+  - [10.9. I. Problem Name: Swapping With Matrix](#109-i-problem-name-swapping-with-matrix)
+  - [10.10. J. Problem Name: Average](#1010-j-problem-name-average)
+  - [10.11. K. Problem Name: Shift Right](#1011-k-problem-name-shift-right)
+  - [10.12. L. Problem Name: New Array](#1012-l-problem-name-new-array)
+  - [10.13. M. Problem Name: Distinct Numbers](#1013-m-problem-name-distinct-numbers)
+  - [10.14. N. Problem Name: Shift Zeros](#1014-n-problem-name-shift-zeros)
+  - [10.15. O. Problem Name: Five in One](#1015-o-problem-name-five-in-one)
+- [11. Sheet 6 (Math - Geometry):](#11-sheet-6-math---geometry)
+  - [11.1. A. Problem Name: Power Of Two](#111-a-problem-name-power-of-two)
+  - [11.2. B. Problem Name: Prime checking](#112-b-problem-name-prime-checking)
+  - [11.3. C. Problem Name: Sum of Range](#113-c-problem-name-sum-of-range)
+  - [11.4. D. Problem Name: Xor](#114-d-problem-name-xor)
+  - [11.5. E. Problem Name: Maximum Distinct Numbers](#115-e-problem-name-maximum-distinct-numbers)
+  - [11.6. F. Problem Name: Multiplication of Matrices](#116-f-problem-name-multiplication-of-matrices)
+  - [11.7. G. Problem Name: Summation of its divisors](#117-g-problem-name-summation-of-its-divisors)
+  - [11.8. H. Problem Name: GCD](#118-h-problem-name-gcd)
+  - [11.9. I. Problem Name: Divisability](#119-i-problem-name-divisability)
+  - [11.10. J. Problem Name: Prime Factors](#1110-j-problem-name-prime-factors)
+  - [11.11. K. Problem Name: Combination and Permutation](#1111-k-problem-name-combination-and-permutation)
+  - [11.12. L. Problem Name: Pascal Triangle](#1112-l-problem-name-pascal-triangle)
+  - [11.13. M. Problem Name: Divisible](#1113-m-problem-name-divisible)
+  - [11.14. N. Problem Name: Convert to Base](#1114-n-problem-name-convert-to-base)
+  - [11.15. O. Problem Name: Big Add and Multiply](#1115-o-problem-name-big-add-and-multiply)
+  - [11.16. P. Problem Name: Factorial Digits](#1116-p-problem-name-factorial-digits)
+  - [11.17. Q. Problem Name: Product](#1117-q-problem-name-product)
+  - [11.18. R. Problem Name: Distance points](#1118-r-problem-name-distance-points)
+  - [11.19. S. Problem Name: Is Triangle](#1119-s-problem-name-is-triangle)
+  - [11.20. T. Problem Name: Circle Task](#1120-t-problem-name-circle-task)
+  - [11.21. U. Problem Name: Straight Line](#1121-u-problem-name-straight-line)
+  - [11.22. V. Problem Name: Two Lines](#1122-v-problem-name-two-lines)
+  - [11.23. W. Problem Name: Circles](#1123-w-problem-name-circles)
+  - [11.24. X. Problem Name: Rectangle](#1124-x-problem-name-rectangle)
+  - [11.25. Y. Problem Name: Common Area](#1125-y-problem-name-common-area)
+  - [11.26. Z. Problem Name: Geometry Test](#1126-z-problem-name-geometry-test)
+- [12. Sheet 7 (Recursion):](#12-sheet-7-recursion)
+  - [12.1. A. Problem Name: Print Recursion](#121-a-problem-name-print-recursion)
+  - [12.2. B. Problem Name: Print from 1 to N](#122-b-problem-name-print-from-1-to-n)
+  - [12.3. C. Problem Name: Print from N to 1](#123-c-problem-name-print-from-n-to-1)
+  - [12.4. D. Problem Name: Print Digits using Recursion](#124-d-problem-name-print-digits-using-recursion)
+  - [12.5. E. Problem Name: Base Converssion](#125-e-problem-name-base-converssion)
+  - [12.6. F. Problem Name: Print Even Indices](#126-f-problem-name-print-even-indices)
+  - [12.7. G. Problem Name: Pyramid](#127-g-problem-name-pyramid)
+  - [12.8. H. Problem Name: Inverted Pyramid](#128-h-problem-name-inverted-pyramid)
+  - [12.9. I. Problem Name: Count Vowels](#129-i-problem-name-count-vowels)
+  - [12.10. J. Problem Name: Factorial](#1210-j-problem-name-factorial)
+  - [12.11. K. Problem Name: Max Number](#1211-k-problem-name-max-number)
+  - [12.12. L. Problem Name: Summation](#1212-l-problem-name-summation)
+  - [12.13. M. Problem Name: Suffix Sum](#1213-m-problem-name-suffix-sum)
+  - [12.14. N. Problem Name: Sum of a Matrix](#1214-n-problem-name-sum-of-a-matrix)
+  - [12.15. O. Problem Name: Fibonacci](#1215-o-problem-name-fibonacci)
+  - [12.16. P. Problem Name: Log2](#1216-p-problem-name-log2)
+  - [12.17. Q. Problem Name: 3n + 1 sequence](#1217-q-problem-name-3n--1-sequence)
+  - [12.18. R. Problem Name: Palindrome Array](#1218-r-problem-name-palindrome-array)
+  - [12.19. S. Problem Name: Array Average](#1219-s-problem-name-array-average)
+  - [12.20. T. Problem Name: Combination](#1220-t-problem-name-combination)
+  - [12.21. U. Problem Name: Knapsack](#1221-u-problem-name-knapsack)
+  - [12.22. V. Problem Name: Creating Expression1](#1222-v-problem-name-creating-expression1)
+  - [12.23. W. Problem Name: Reach Value](#1223-w-problem-name-reach-value)
+  - [12.24. X. Problem Name: The maximum path-sum](#1224-x-problem-name-the-maximum-path-sum)
+  - [12.25. Y. Problem Name: Number of Ways](#1225-y-problem-name-number-of-ways)
+  - [12.26. Z. Problem Name: Left Max](#1226-z-problem-name-left-max)
+- [13. Sheet 8 (General easy):](#13-sheet-8-general-easy)
+  - [13.1. A Palindromes Replace:](#131-a-palindromes-replace)
+  - [13.2. B Watermelon:](#132-b-watermelon)
+  - [13.3. C Koko And The Transformation:](#133-c-koko-and-the-transformation)
+  - [13.4. D Bear and Big Brother:](#134-d-bear-and-big-brother)
+  - [13.5. E George and Accommodation:](#135-e-george-and-accommodation)
+  - [13.6. F Fox And Snake:](#136-f-fox-and-snake)
+  - [13.7. G Magnets:](#137-g-magnets)
+  - [13.8. H Presents:](#138-h-presents)
+  - [13.9. I Colorful Stones (Simplified Edition)1:](#139-i-colorful-stones-simplified-edition1)
+  - [13.10. J Lucky Division:](#1310-j-lucky-division)
+  - [13.11. K Prime Fibonacci:](#1311-k-prime-fibonacci)
+  - [13.12. L Sereja and Dima:](#1312-l-sereja-and-dima)
+  - [13.13. M The New Year: Meeting Friends:](#1313-m-the-new-year-meeting-friends)
+  - [13.14. N Cakeminator:](#1314-n-cakeminator)
+  - [13.15. O Free Ice Cream:](#1315-o-free-ice-cream)
+  - [13.16. P Police Recruits:](#1316-p-police-recruits)
+  - [13.17. Q Night at the Museum:](#1317-q-night-at-the-museum)
+  - [13.18. R Arrival of the General:](#1318-r-arrival-of-the-general)
+  - [13.19. S Good Number:](#1319-s-good-number)
+  - [13.20. T Helpful Maths:](#1320-t-helpful-maths)
+  - [13.21. U Ilya and Bank Account1:](#1321-u-ilya-and-bank-account1)
+  - [13.22. V Is it rated:](#1322-v-is-it-rated)
+  - [13.23. W Mahmoud and Longest Uncommon Subsequence:](#1323-w-mahmoud-and-longest-uncommon-subsequence)
+  - [13.24. X Panoramix's Prediction:](#1324-x-panoramixs-prediction)
+  - [13.25. Y Team Olympiad:](#1325-y-team-olympiad)
+  - [13.26. Z Decoding:](#1326-z-decoding)
+- [14. Sheet 9 (General medium):](#14-sheet-9-general-medium)
+  - [14.1. A. Problem Name: Drawing Task](#141-a-problem-name-drawing-task)
+  - [14.2. B. Problem Name: Arpa’s hard exam and Mehrdad’s naive cheat](#142-b-problem-name-arpas-hard-exam-and-mehrdads-naive-cheat)
+  - [14.3. C. Problem Name: Dragons1](#143-c-problem-name-dragons1)
+  - [14.4. D. Problem Name: Juicer](#144-d-problem-name-juicer)
+  - [14.5. E. Problem Name: Keyboard](#145-e-problem-name-keyboard)
+  - [14.6. F. Problem Name: Puzzles1](#146-f-problem-name-puzzles1)
+  - [14.7. G. Problem Name: Twins1](#147-g-problem-name-twins1)
+  - [14.8. H. Problem Name: Launch of Collider](#148-h-problem-name-launch-of-collider)
+  - [14.9. I. Problem Name: Lineland Mail](#149-i-problem-name-lineland-mail)
+  - [14.10. J. Problem Name: Shaass and Oskols1](#1410-j-problem-name-shaass-and-oskols1)
+  - [14.11. K. Problem Name: Stars Drawing (Easy Edition)](#1411-k-problem-name-stars-drawing-easy-edition)
+  - [14.12. L. Problem Name: Announcement !](#1412-l-problem-name-announcement-)
+  - [14.13. M. Problem Name: !Palindromes](#1413-m-problem-name-palindromes)
+  - [14.14. N. Problem Name: Pumbaa And Apples](#1414-n-problem-name-pumbaa-and-apples)
+  - [14.15. O. Problem Name: Yaroslav and Permutations1](#1415-o-problem-name-yaroslav-and-permutations1)
+  - [14.16. P. Problem Name: Calculating Function](#1416-p-problem-name-calculating-function)
+  - [14.17. Q. Problem Name: Dreamoon and Stairs](#1417-q-problem-name-dreamoon-and-stairs)
+  - [14.18. R. Problem Name: Ksenia and Pan Scales](#1418-r-problem-name-ksenia-and-pan-scales)
+  - [14.19. S. Problem Name: Mahmoud and a Triangle](#1419-s-problem-name-mahmoud-and-a-triangle)
+  - [14.20. T. Problem Name: Olesya and Rodion](#1420-t-problem-name-olesya-and-rodion)
+  - [14.21. U. Problem Name: T-primes1](#1421-u-problem-name-t-primes1)
+  - [14.22. V. Problem Name: Balanced Rating Changes](#1422-v-problem-name-balanced-rating-changes)
+  - [14.23. W. Problem Name: Football1](#1423-w-problem-name-football1)
+  - [14.24. X. Problem Name: Mountain Scenery1](#1424-x-problem-name-mountain-scenery1)
+  - [14.25. Y. Problem Name: Polo the Penguin and Segments 1](#1425-y-problem-name-polo-the-penguin-and-segments-1)
+  - [14.26. Z. Problem Name: Fraction](#1426-z-problem-name-fraction)
+- [15. Sheet 10 (General Hard):](#15-sheet-10-general-hard)
+  - [15.1. A. Problem Name: Palindromes Replace](#151-a-problem-name-palindromes-replace)
+  - [15.2. B. Problem Name: Delete from the Left](#152-b-problem-name-delete-from-the-left)
+  - [15.3. C. Problem Name: Koko And The Transformation](#153-c-problem-name-koko-and-the-transformation)
+  - [15.4. D. Problem Name: Hussien and Strings](#154-d-problem-name-hussien-and-strings)
+  - [15.5. E. Problem Name: Construct The Sum](#155-e-problem-name-construct-the-sum)
+  - [15.6. F. Problem Name: Marks](#156-f-problem-name-marks)
+  - [15.7. G. Problem Name: Smallest Product](#157-g-problem-name-smallest-product)
+  - [15.8. H. Problem Name: Chewbaсca and Number](#158-h-problem-name-chewbaсca-and-number)
+  - [15.9. I. Problem Name: Coins1](#159-i-problem-name-coins1)
+  - [15.10. J. Problem Name: Help Vasilisa the Wise 21](#1510-j-problem-name-help-vasilisa-the-wise-21)
+  - [15.11. K. Problem Name: Snacktower](#1511-k-problem-name-snacktower)
+  - [15.12. L. Problem Name: Two Squares](#1512-l-problem-name-two-squares)
+  - [15.13. M. Problem Name: Postcard](#1513-m-problem-name-postcard)
+  - [15.14. N. Problem Name: Katryoshka](#1514-n-problem-name-katryoshka)
+  - [15.15. O. Problem Name: Help Koko](#1515-o-problem-name-help-koko)
+  - [15.16. P. Problem Name: No Time for Dragons](#1516-p-problem-name-no-time-for-dragons)
+  - [15.17. Q. Problem Name: Bulbs](#1517-q-problem-name-bulbs)
+  - [15.18. R. Problem Name: Cut Ribbon](#1518-r-problem-name-cut-ribbon)
+  - [15.19. S. Problem Name: DZY Loves Chessboard](#1519-s-problem-name-dzy-loves-chessboard)
+  - [15.20. T. Problem Name: Easter Eggs1](#1520-t-problem-name-easter-eggs1)
+  - [15.21. U. Problem Name: From S To T](#1521-u-problem-name-from-s-to-t)
+  - [15.22. V. Problem Name: New Password](#1522-v-problem-name-new-password)
+  - [15.23. W. Problem Name: Hussien and Arrays 2](#1523-w-problem-name-hussien-and-arrays-2)
+  - [15.24. X. Problem Name: Strange Addition1](#1524-x-problem-name-strange-addition1)
+  - [15.25. Y. Problem Name: Spiral](#1525-y-problem-name-spiral)
+  - [15.26. Z. Problem Name: Triangle1](#1526-z-problem-name-triangle1)
 
 
 # 1. Sheet 1 (Data type and Conditions):
@@ -1383,25 +1394,206 @@ any_number / 0          // Undefined behavior or runtime error
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219432/problem/A
 
+```c
+#include <stdio.h>
+
+int main() {
+    int n; 
+    scanf("%d", &n);
+
+    for(int i = 1; i <= n; i++) {
+        printf("%d\n", i);
+    }
+
+    return 0;
+}
+```
+
 ## 3.2. B. Problem Name: Even Numbers
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219432/problem/B
+
+```c
+#include <stdio.h>
+#include <stdbool.h>
+
+int main() {
+    int n;
+    scanf("%d", &n);
+
+    bool isEven = false;
+
+    for(int i = 1; i <=n; i++){
+        if(i % 2 == 0){
+            isEven = true;
+            printf("%d\n", i);
+        }
+    }
+    if(!isEven){
+        printf("-1");
+    }
+
+    return 0;
+}
+```
 
 ## 3.3. C. Problem Name: Even, Odd, Positive and Negative
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219432/problem/C
 
+```c
+#include <stdio.h>
+
+int main() {
+    int n;
+    scanf("%d", &n);
+    int arr[n];
+
+    for(int i = 0; i < n; i++){
+        scanf("%d", &arr[i]);
+    }
+
+    int evenCount = 0;
+    int oddCount = 0;
+    int PositiveCount = 0;
+    int NegativeCount = 0;
+
+    for(int i = 0; i < n; i++){
+        if(arr[i] % 2 == 0){
+            evenCount++;
+        }
+        if(arr[i] % 2 != 0){
+            oddCount++;
+        }
+        if(arr[i] > 0){
+            PositiveCount++;
+        }
+        if(arr[i] < 0){
+            NegativeCount++;
+        }
+    }
+
+    printf("Even: %d\n", evenCount);
+    printf("Odd: %d\n", oddCount);
+    printf("Positive: %d\n", PositiveCount);
+    printf("Negative: %d", NegativeCount);
+
+    return 0;
+}
+```
+
+```c
+#include <stdio.h>
+
+int main() {
+    int n;
+    scanf("%d", &n);
+
+    int even = 0, odd = 0;
+    int positive = 0, negative = 0;
+
+    for (int i = 1; i <= n; i++) {
+        int x;
+        scanf("%d", &x);
+
+        // Check even and odd
+        if (x % 2 == 0) {
+            even++;
+        } else {
+            odd++;
+        }
+
+        // Check positive and negative
+        if (x > 0) {
+            positive++;
+        } else if (x < 0) {
+            negative++;
+        }
+    }
+
+    printf("Even: %d\n", even);
+    printf("Odd: %d\n", odd);
+    printf("Positive: %d\n", positive);
+    printf("Negative: %d\n", negative);
+
+    return 0;
+}
+```
+
 ## 3.4. D. Problem Name: Fixed Password
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219432/problem/D
+
+```c
+#include <stdio.h>
+
+int main() {
+    int n;
+
+    while(1){
+        scanf("%d", &n);
+
+        if(n == 1999){
+            printf("Correct");
+            break;
+        }
+        else{
+            printf("Wrong\n");
+        }
+    }
+
+    return 0;
+}
+```
 
 ## 3.5. E. Problem Name: Max
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219432/problem/E
 
+```c
+#include <stdio.h>
+
+int main() {
+    int n;
+    scanf("%d", &n);
+
+    int arr[n];
+    for(int i = 0; i < n; i++){
+        scanf("%d", &arr[i]);
+    }
+
+    int max = arr[0];
+    for(int i = 0; i < n; i++){
+        if(arr[i] >= max){
+            max = arr[i];
+        }
+    }
+
+    printf("%d", max);
+
+    return 0;
+}
+```
+
+
 ## 3.6. F. Problem Name: Multiplication Table
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219432/problem/F
+
+```c
+#include <stdio.h>
+
+int main() {
+    int n;
+    scanf("%d", &n);
+
+    for(int i = 1; i <= 12; i++){
+        printf("%d * %d = %d\n", n, i, n * i);
+    }
+
+    return 0;
+}
+```
 
 ## 3.7. G. Problem Name: Factorial
 
@@ -2433,6 +2625,237 @@ https://codeforces.com/group/MWSDmqGsZm/contest/219774/problem/Y
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219774/problem/Z
 
+## 6.27. Basic Array Operations:
+
+### 6.27.1. Reverse Array Element:
+![alt text](./images/Array3.png)
+
+- Normal Method:
+
+```c
+#include <stdio.h>
+
+int main(){
+    int n;
+    scanf("%d", &n);
+    int arr[n];
+
+    for (int i = 0; i < n; i++)
+    {
+        scanf("%d", &arr[i]);
+    }
+
+    for (int i = n - 1; i >= 0; i--)
+    {
+        printf("%d ", arr[i]);
+    }
+
+    return 0;
+}
+```
+
+![alt text](./images/array4.png)
+
+- Two Pointer Method:
+
+![alt text](./images/two-pointer-technique.png)
+
+```c
+#include <stdio.h>
+
+int main()
+{
+    int n;
+    scanf("%d", &n);
+
+    int arr[n];
+
+    for (int i = 0; i < n; i++)
+    {
+        scanf("%d", &arr[i]);
+    }
+
+    int left = 0;
+    int right = n - 1;
+
+    while (left < right){
+        // Swap elements
+        int temp = arr[left];
+        arr[left] = arr[right];
+        arr[right] = temp;
+
+        left++;
+        right--;
+    }
+
+    for (int i = 0; i < n; i++)
+    {
+        printf("%d ", arr[i]);
+    }
+
+    return 0;
+}
+```
+
+![alt text](./images/array4.png)
+
+
+### 6.27.2. Insert Array Element:
+
+![alt text](./images/insert-array-element.png)
+
+```c
+#include <stdio.h>
+
+int main()
+{
+    int arr[6] = {10, 20, 30, 40, 50}; 
+
+    arr[5] = arr[4]; 
+    arr[4] = arr[3];
+    arr[3] = arr[2];
+    arr[2] = arr[1];
+    arr[1] = 100;
+
+    for (int i = 0; i < 6; i++)
+    {
+        printf("%d ", arr[i]); // 10 100 20 30 40 50
+    }
+
+    return 0;
+}
+```
+
+```c
+#include <stdio.h>
+
+int main() {
+    int n;
+    scanf("%d", &n);
+
+    int arr[n + 1];
+
+    for(int i = 0; i < n; i++){
+        scanf("%d", &arr[i]);
+    }
+
+    int index, element;
+    scanf("%d %d", &index, &element);
+    
+    for(int i = n; i > index; i--){
+        arr[i] = arr[i - 1];
+    }
+
+    arr[index] = element;
+
+    for(int i = 0; i <= n; i++){
+        printf("%d ", arr[i]);
+    }
+
+    return 0;
+}
+```
+
+![alt text](./images/array7.png)
+
+
+### 6.27.3. Remove Array Element:
+
+![alt text](./images/remove-array.png)
+
+```c
+#include <stdio.h>
+
+int main()
+{
+    int arr[5] = {10, 20, 30, 40, 50};
+    arr[1] = arr[2];
+    arr[2] = arr[3];
+    arr[3] = arr[4];
+
+    for (int i = 0; i < 5 - 1; i++)
+    {
+        printf("%d ", arr[i]); // 10 30 40 50
+    }
+
+    return 0;
+}
+```
+
+```c
+#include <stdio.h>
+
+int main() {
+    int n;
+    scanf("%d", &n);
+
+    int arr[n];
+
+    for(int i = 0; i < n; i++){
+        scanf("%d", &arr[i]);
+    }
+
+    int index;
+    scanf("%d", &index);
+
+    for(int i = index; i < n - 1; i++){
+        arr[i] = arr[i + 1];
+    }
+
+    for(int i = 0; i < n - 1; i++){
+        printf("%d ", arr[i]);
+    }
+
+    return 0;
+}
+```
+
+![alt text](./images/array9.png)
+
+
+### 6.27.4. Array Concatenation:
+![alt text](./images/array-concatenation.png)
+
+```c
+#include <stdio.h>
+
+int main() {
+    int n;
+    scanf("%d", &n);
+    int a[n];
+    for(int i = 0; i < n; i++){
+        scanf("%d", &a[i]);
+    }
+
+    int m;
+    scanf("%d", &m);
+    int b[m];
+    for(int i = 0; i < m; i++){
+        scanf("%d", &b[i]);
+    }
+
+    int ab[n + m];
+
+    for(int i = 0; i < n; i++){
+        ab[i] = a[i];
+    }
+
+    for(int i = n; i < n + m; i++){
+        ab[i] = b[i - n];
+    }
+
+    for(int i = 0; i < n + m; i++){
+        printf("%d ", ab[i]);
+    }
+
+    return 0;
+}
+```
+
+![alt text](./images/array11.png)
+
+
+
 # 7. Contest 3:
 ## 7.1. A. Problem Name: Square or rectangle
 
@@ -2462,647 +2885,1025 @@ https://codeforces.com/group/MWSDmqGsZm/contest/329103/problem/F
 
 https://codeforces.com/group/MWSDmqGsZm/contest/329103/problem/G
 
-# 8. Sheet 4 (Strings):
-## 8.1. A. Problem Name: Create A New String
+
+# 8. Basic String Operations:
+### 8.0.1. Length of a string:
+
+```c
+#include <stdio.h>
+
+int main(){
+    char str[100];
+    scanf("%s", str);
+    
+    int i = 0;
+    int count = 0;
+
+    while(str[i] != '\0'){
+        count++;
+        i++;
+    }
+  
+    printf("%d", count);
+  
+    return 0;
+}
+```
+
+```c
+#include<stdio.h>
+
+int main(){
+    char str[100];
+    scanf("%s", str);
+
+    int count = 0;
+    
+    for(int i = 0; str[i] != '\0'; i++){
+        count++;
+    }
+    
+    printf("%d", count);
+
+    return 0;
+}
+```
+
+```c
+#include <stdio.h>
+#include <string.h>
+
+int main(){
+    char str[100];
+
+    scanf("%s", str);
+
+    printf("%d", strlen(str));
+
+    return 0;
+}
+```
+
+![alt text](./images/length-of-string.png)
+
+### 8.0.2. String Copy:
+
+![alt text](./images/string-copy2.png)
+
+```c
+#include <stdio.h>
+#include <string.h>
+
+int main(){
+    char str1[100], str2[100];
+    scanf("%s %s", str1, str2);
+
+    for(int i = 0; i <= strlen(str2); i++){
+        str1[i] = str2[i];
+    }
+    
+    printf("%s %s", str1, str2);
+
+    return 0;
+}
+```
+
+```c
+#include <stdio.h>
+#include <string.h>
+
+int main(){
+    char str1[100], str2[100];
+    scanf("%s %s", str1, str2);
+
+    strcpy(str1,str2);
+
+    printf("%s %s", str1, str2);
+    
+    return 0;
+}
+```
+
+### 8.0.3. String Lexicographical Comparison:
+
+```
+apple < apply
+apple < applicant
+acde > abcdegdf 
+abcd > abc
+abd < abde
+abd == abd
+abc < edf
+abcd < adef
+```
+
+```c
+#include <stdio.h>
+
+int main(){
+    char str1[100], str2[100];
+    scanf("%s %s", str1, str2);
+
+    int i = 0;
+
+    while(1){
+        // Case 1
+        if(str1[i] == '\0' && str2[i] == '\0'){
+            printf("str1 == str2");
+            break;
+        }
+
+        // Case 2
+        else if(str1[i] == '\0'){
+            printf("str1 is smaller");
+            break;
+        }
+
+        // case 3
+        else if(str2[i] == '\0'){
+            printf("str2 is smaller");
+            break;
+        }
+
+        // case 4
+        else if(str1[i] < str2[i]){
+            printf("str1 is smaller");
+            break;
+        }
+
+        // case 5
+        else if(str2[i] < str1[i]){
+            printf("str2 is smaller");
+            break;
+        }
+
+        // else if(str1[i] == str2[i]){
+        //     i++;
+        // }
+
+        i++;
+
+    }
+    
+    return 0;
+}
+```
+
+```c
+#include <stdio.h>
+
+int main(){
+    char str1[100], str2[100];
+
+    scanf("%s %s", str1, str2);
+
+    int i = 0;
+
+    while (1) {
+        if (str1[i] != str2[i]) {
+            if (str1[i] > str2[i]) {
+                printf("%s is greater\n", str1);
+            }
+            else {
+                printf("%s is smaller\n", str1);
+            }
+
+            break;
+        }
+
+        if (str1[i] == '\0') {
+            printf("Both strings are equal\n");
+            break;
+        }
+
+        i++;
+    }
+
+    return 0;
+}
+```
+
+```c
+#include <stdio.h>
+#include <string.h>
+
+int main(){
+    char str1[100], str2[200];
+    scanf("%s %s", str1, str2);
+
+    int check = strcmp(str1, str2);
+
+    if(check < 0){
+        printf("str1 is small");
+    }
+    else if(check > 0){
+        printf("str2 is small");
+    }
+    else{
+        printf("Str1 == str2");
+    }
+
+    return 0;
+}
+```
+
+Note: here strcmp(str1,str2) function return 3 values: 
+- 0 if both strings are equal
+- a negative value if str1 is less than str2
+- a positive value if str1 is greater than str2
+
+### 8.0.4. String Concatenation:
+
+![alt text](./images/string-concatination.jpg)
+
+```c
+#include <stdio.h>
+#include <string.h>
+
+int main(){
+    char str1[100], str2[100];
+
+    scanf("%s %s", str1, str2);
+
+    int len1 = strlen(str1);
+    int len2 = strlen(str2);
+
+    char str3[len1 + len2 + 1];
+
+    for (int i = 0; i < len1; i++){
+        str3[i] = str1[i];
+    }
+
+    for (int i = 0; i <= len2; i++){
+        str3[len1 + i] = str2[i];
+    }
+
+    printf("%s", str3);
+
+    return 0;
+}
+```
+
+```c
+#include <stdio.h>
+#include <string.h>
+
+int main(){
+    char str1[200], str2[100];
+    scanf("%s %s", str1, str2);
+
+    int len1 = strlen(str1);
+    int len2 = strlen(str2);
+
+    for(int i = 0; i <= len2; i++){
+        str1[len1 + i] = str2[i];
+    }
+    
+    printf("%s", str1);
+    
+    return 0;
+}
+```
+
+```c
+#include <stdio.h>
+#include <string.h>
+
+int main(){
+    char str1[200], str2[100];
+
+    scanf("%s %s", str1, str2);
+
+    strcat(str1, str2);
+
+    printf("%s", str1);
+
+    return 0;
+}
+```
+
+### 8.0.5. Counting or Frequency String:
+![alt text](./images/counting.png)
+
+```c
+#include <stdio.h>
+#include <string.h>
+
+int main(){
+    char str[100];
+    scanf("%s", str);
+
+    int cnt[26] = {0};  
+
+    for(int i = 0; i < strlen(str); i++){
+        cnt[str[i] - 'a']++;  // or str[i] - 97; 
+    }
+    for(int i = 0; i < 26; i++){
+        printf("%c = %d\n", i + 'a', cnt[i]);
+    }
+
+    return 0; 
+}
+```
+
+![alt text](./images/counting2.png)
+
+```c
+#include <stdio.h>
+#include <string.h>
+
+int main(){
+    char str[100];
+    scanf("%s", str);
+
+    int cnt[26] = {0};
+
+    for(int i = 0; i < strlen(str); i++){
+        int value = str[i] - 'a';
+        cnt[value]++;
+    }
+    for(int i = 0; i < 26; i++){
+        if(cnt[i] != 0){
+            printf("%c = %d\n", i + 97, cnt[i]);
+        }
+    }
+
+    return 0;
+}
+```
+
+![alt text](./images/counting3.png)
+
+```c
+#include <stdio.h>
+#include <string.h>
+
+int main(){
+    char str[100];
+    scanf("%s", str);
+
+    int cnt[26] = {0};
+
+    for(int i = 0; i < strlen(str); i++){
+        int value = str[i] - 'a';
+        cnt[value]++;
+    }
+    
+    for(int i = 0; i < strlen(str); i++){
+        int value = str[i] - 97;
+        if(cnt[value] != 0){
+            printf("%c = %d\n", value + 97, cnt[value]);
+        }
+        cnt[value] = 0;
+    }
+    
+    return 0;
+}
+```
+
+
+
+# 9. Sheet 4 (Strings):
+## 9.1. A. Problem Name: Create A New String
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/A
 
-## 8.2. B. Problem Name: Let's use Getline
+## 9.2. B. Problem Name: Let's use Getline
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/B
 
-## 8.3. C. Problem Name: Compare
+## 9.3. C. Problem Name: Compare
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/C
 
-## 8.4. D. Problem Name: Strings
+## 9.4. D. Problem Name: Strings
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/D
 
-## 8.5. E. Problem Name: Count
+## 9.5. E. Problem Name: Count
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/E
 
-## 8.6. F. Problem Name: Way Too Long Words
+## 9.6. F. Problem Name: Way Too Long Words
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/F
 
-## 8.7. G. Problem Name: Conversion
+## 9.7. G. Problem Name: Conversion
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/G
 
-## 8.8. H. Problem Name: Good or Bad
+## 9.8. H. Problem Name: Good or Bad
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/H
 
-## 8.9. I. Problem Name: Palindrome
+## 9.9. I. Problem Name: Palindrome
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/I
 
-## 8.10. J. Problem Name: Count Letters
+## 9.10. J. Problem Name: Count Letters
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/J
 
-## 8.11. K. Problem Name: I Love strings
+## 9.11. K. Problem Name: I Love strings
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/K
 
-## 8.12. L. Problem Name: String Functions
+## 9.12. L. Problem Name: String Functions
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/L
 
-## 8.13. M. Problem Name: Subsequence String
+## 9.13. M. Problem Name: Subsequence String
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/M
 
-## 8.14. N. Problem Name: Max Subsequence
+## 9.14. N. Problem Name: Max Subsequence
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/N
 
-## 8.15. O. Problem Name: Sort String
+## 9.15. O. Problem Name: Sort String
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/O
 
-## 8.16. P. Problem Name: Count Words
+## 9.16. P. Problem Name: Count Words
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/P
 
-## 8.17. Q. Problem Name: Reverse Words
+## 9.17. Q. Problem Name: Reverse Words
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/Q
 
-## 8.18. R. Problem Name: String Score
+## 9.18. R. Problem Name: String Score
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/R
 
-## 8.19. S. Problem Name: Max Split
+## 9.19. S. Problem Name: Max Split
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/S
 
-## 8.20. T. Problem Name: URL
+## 9.20. T. Problem Name: URL
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/T
 
-## 8.21. U. Problem Name: New Words
+## 9.21. U. Problem Name: New Words
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/U
 
-## 8.22. V. Problem Name: Replace Word
+## 9.22. V. Problem Name: Replace Word
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/V
 
-## 8.23. W. Problem Name: Encrypt & Decrypt Message
+## 9.23. W. Problem Name: Encrypt & Decrypt Message
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/W
 
-## 8.24. X. Problem Name: Comparison
+## 9.24. X. Problem Name: Comparison
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/X
 
-## 8.25. Y. Problem Name: Min Cost String
+## 9.25. Y. Problem Name: Min Cost String
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/Y
 
-## 8.26. Z. Problem Name: Clean Code
+## 9.26. Z. Problem Name: Clean Code
 
 https://codeforces.com/group/MWSDmqGsZm/contest/219856/problem/Z
 
-# 9. Sheet 5 (Functions):
+# 10. Sheet 5 (Functions):
 
-## 9.1. A. Problem Name: Add
+## 10.1. A. Problem Name: Add
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223205/problem/A
 
-## 9.2. B. Problem Name: Print
+## 10.2. B. Problem Name: Print
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223205/problem/B
 
-## 9.3. C. Problem Name: Wonderful Number
+## 10.3. C. Problem Name: Wonderful Number
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223205/problem/C
 
-## 9.4. D. Problem Name: Prime Function
+## 10.4. D. Problem Name: Prime Function
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223205/problem/D
 
-## 9.5. E. Problem Name: Swap
+## 10.5. E. Problem Name: Swap
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223205/problem/E
 
-## 9.6. F. Problem Name: Equation
+## 10.6. F. Problem Name: Equation
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223205/problem/F
 
-## 9.7. G. Problem Name: Max and MIN
+## 10.7. G. Problem Name: Max and MIN
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223205/problem/G
 
-## 9.8. H. Problem Name: N Times
+## 10.8. H. Problem Name: N Times
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223205/problem/H
 
-## 9.9. I. Problem Name: Swapping With Matrix
+## 10.9. I. Problem Name: Swapping With Matrix
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223205/problem/I
 
-## 9.10. J. Problem Name: Average
+## 10.10. J. Problem Name: Average
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223205/problem/J
 
-## 9.11. K. Problem Name: Shift Right
+## 10.11. K. Problem Name: Shift Right
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223205/problem/K
 
-## 9.12. L. Problem Name: New Array
+## 10.12. L. Problem Name: New Array
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223205/problem/L
 
-## 9.13. M. Problem Name: Distinct Numbers
+## 10.13. M. Problem Name: Distinct Numbers
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223205/problem/M
 
-## 9.14. N. Problem Name: Shift Zeros
+## 10.14. N. Problem Name: Shift Zeros
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223205/problem/N
 
-## 9.15. O. Problem Name: Five in One
+## 10.15. O. Problem Name: Five in One
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223205/problem/O
 
-# 10. Sheet 6 (Math - Geometry): 
-## 10.1. A. Problem Name: Power Of Two
+# 11. Sheet 6 (Math - Geometry): 
+## 11.1. A. Problem Name: Power Of Two
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/A
 
-## 10.2. B. Problem Name: Prime checking
+## 11.2. B. Problem Name: Prime checking
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/B
 
-## 10.3. C. Problem Name: Sum of Range
+## 11.3. C. Problem Name: Sum of Range
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/C
 
-## 10.4. D. Problem Name: Xor
+## 11.4. D. Problem Name: Xor
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/D
 
-## 10.5. E. Problem Name: Maximum Distinct Numbers
+## 11.5. E. Problem Name: Maximum Distinct Numbers
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/E
 
-## 10.6. F. Problem Name: Multiplication of Matrices
+## 11.6. F. Problem Name: Multiplication of Matrices
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/F
 
-## 10.7. G. Problem Name: Summation of its divisors
+## 11.7. G. Problem Name: Summation of its divisors
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/G
 
-## 10.8. H. Problem Name: GCD
+## 11.8. H. Problem Name: GCD
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/H
 
-## 10.9. I. Problem Name: Divisability
+## 11.9. I. Problem Name: Divisability
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/I
 
-## 10.10. J. Problem Name: Prime Factors
+## 11.10. J. Problem Name: Prime Factors
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/J
 
-## 10.11. K. Problem Name: Combination and Permutation
+## 11.11. K. Problem Name: Combination and Permutation
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/K
 
-## 10.12. L. Problem Name: Pascal Triangle
+## 11.12. L. Problem Name: Pascal Triangle
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/L
 
-## 10.13. M. Problem Name: Divisible
+## 11.13. M. Problem Name: Divisible
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/M
 
-## 10.14. N. Problem Name: Convert to Base
+## 11.14. N. Problem Name: Convert to Base
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/N
 
-## 10.15. O. Problem Name: Big Add and Multiply
+## 11.15. O. Problem Name: Big Add and Multiply
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/O
 
-## 10.16. P. Problem Name: Factorial Digits
+## 11.16. P. Problem Name: Factorial Digits
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/P
 
-## 10.17. Q. Problem Name: Product
+## 11.17. Q. Problem Name: Product
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/Q
 
-## 10.18. R. Problem Name: Distance points
+## 11.18. R. Problem Name: Distance points
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/R
 
-## 10.19. S. Problem Name: Is Triangle
+## 11.19. S. Problem Name: Is Triangle
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/S
 
-## 10.20. T. Problem Name: Circle Task
+## 11.20. T. Problem Name: Circle Task
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/T
 
-## 10.21. U. Problem Name: Straight Line
+## 11.21. U. Problem Name: Straight Line
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/U
 
-## 10.22. V. Problem Name: Two Lines
+## 11.22. V. Problem Name: Two Lines
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/V
 
-## 10.23. W. Problem Name: Circles
+## 11.23. W. Problem Name: Circles
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/W
 
-## 10.24. X. Problem Name: Rectangle
+## 11.24. X. Problem Name: Rectangle
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/X
 
-## 10.25. Y. Problem Name: Common Area
+## 11.25. Y. Problem Name: Common Area
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/Y
 
-## 10.26. Z. Problem Name: Geometry Test
+## 11.26. Z. Problem Name: Geometry Test
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223338/problem/Z
 
-# 11. Sheet 7 (Recursion): 
-## 11.1. A. Problem Name: Print Recursion
+# 12. Sheet 7 (Recursion): 
+## 12.1. A. Problem Name: Print Recursion
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/A
 
-## 11.2. B. Problem Name: Print from 1 to N
+## 12.2. B. Problem Name: Print from 1 to N
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/B
 
-## 11.3. C. Problem Name: Print from N to 1
+## 12.3. C. Problem Name: Print from N to 1
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/C
 
-## 11.4. D. Problem Name: Print Digits using Recursion
+## 12.4. D. Problem Name: Print Digits using Recursion
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/D
 
-## 11.5. E. Problem Name: Base Converssion
+## 12.5. E. Problem Name: Base Converssion
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/E
 
-## 11.6. F. Problem Name: Print Even Indices
+## 12.6. F. Problem Name: Print Even Indices
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/F
 
-## 11.7. G. Problem Name: Pyramid
+## 12.7. G. Problem Name: Pyramid
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/G
 
-## 11.8. H. Problem Name: Inverted Pyramid
+## 12.8. H. Problem Name: Inverted Pyramid
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/H
 
-## 11.9. I. Problem Name: Count Vowels
+## 12.9. I. Problem Name: Count Vowels
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/I
 
-## 11.10. J. Problem Name: Factorial
+## 12.10. J. Problem Name: Factorial
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/J
 
-## 11.11. K. Problem Name: Max Number
+## 12.11. K. Problem Name: Max Number
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/K
 
-## 11.12. L. Problem Name: Summation
+## 12.12. L. Problem Name: Summation
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/L
 
-## 11.13. M. Problem Name: Suffix Sum
+## 12.13. M. Problem Name: Suffix Sum
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/M
 
-## 11.14. N. Problem Name: Sum of a Matrix
+## 12.14. N. Problem Name: Sum of a Matrix
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/N
 
-## 11.15. O. Problem Name: Fibonacci
+## 12.15. O. Problem Name: Fibonacci
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/O
 
-## 11.16. P. Problem Name: Log2
+## 12.16. P. Problem Name: Log2
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/P
 
-## 11.17. Q. Problem Name: 3n + 1 sequence
+## 12.17. Q. Problem Name: 3n + 1 sequence
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/Q
 
-## 11.18. R. Problem Name: Palindrome Array
+## 12.18. R. Problem Name: Palindrome Array
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/R
 
-## 11.19. S. Problem Name: Array Average
+## 12.19. S. Problem Name: Array Average
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/S
 
-## 11.20. T. Problem Name: Combination
+## 12.20. T. Problem Name: Combination
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/T
 
-## 11.21. U. Problem Name: Knapsack
+## 12.21. U. Problem Name: Knapsack
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/U
 
-## 11.22. V. Problem Name: Creating Expression1
+## 12.22. V. Problem Name: Creating Expression1
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/V
 
-## 11.23. W. Problem Name: Reach Value
+## 12.23. W. Problem Name: Reach Value
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/W
 
-## 11.24. X. Problem Name: The maximum path-sum
+## 12.24. X. Problem Name: The maximum path-sum
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/X
 
-## 11.25. Y. Problem Name: Number of Ways
+## 12.25. Y. Problem Name: Number of Ways
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/Y
 
-## 11.26. Z. Problem Name: Left Max
+## 12.26. Z. Problem Name: Left Max
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/Z
 
-# 12. Sheet 8 (General easy): 
-## 12.1. A Palindromes Replace:
+# 13. Sheet 8 (General easy): 
+## 13.1. A Palindromes Replace:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/A
 
-## 12.2. B Watermelon:
+## 13.2. B Watermelon:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/B
 
-## 12.3. C Koko And The Transformation:
+## 13.3. C Koko And The Transformation:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/C
-## 12.4. D Bear and Big Brother: 
+## 13.4. D Bear and Big Brother: 
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/D
 
-## 12.5. E George and Accommodation: 
+## 13.5. E George and Accommodation: 
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/E
 
-## 12.6. F Fox And Snake:
+## 13.6. F Fox And Snake:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/F
-## 12.7. G Magnets:
+## 13.7. G Magnets:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/G
-## 12.8. H Presents:
+## 13.8. H Presents:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/H
-## 12.9. I Colorful Stones (Simplified Edition)1:
+## 13.9. I Colorful Stones (Simplified Edition)1:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/I
-## 12.10. J Lucky Division:
+## 13.10. J Lucky Division:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/J
-## 12.11. K Prime Fibonacci:
+## 13.11. K Prime Fibonacci:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/K
-## 12.12. L Sereja and Dima:
+## 13.12. L Sereja and Dima:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/L
-## 12.13. M The New Year: Meeting Friends:
+## 13.13. M The New Year: Meeting Friends:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/M
-## 12.14. N Cakeminator:
+## 13.14. N Cakeminator:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/N
-## 12.15. O Free Ice Cream:
+## 13.15. O Free Ice Cream:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/O
-## 12.16. P Police Recruits:
+## 13.16. P Police Recruits:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/P
-## 12.17. Q Night at the Museum:
+## 13.17. Q Night at the Museum:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/Q
-## 12.18. R Arrival of the General:
+## 13.18. R Arrival of the General:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/R
-## 12.19. S Good Number:
+## 13.19. S Good Number:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/S
-## 12.20. T Helpful Maths:
+## 13.20. T Helpful Maths:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/T
-## 12.21. U Ilya and Bank Account1:
+## 13.21. U Ilya and Bank Account1:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/U
-## 12.22. V Is it rated:
+## 13.22. V Is it rated:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/V
-## 12.23. W Mahmoud and Longest Uncommon Subsequence:
+## 13.23. W Mahmoud and Longest Uncommon Subsequence:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/W
-## 12.24. X Panoramix's Prediction:
+## 13.24. X Panoramix's Prediction:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/X
-## 12.25. Y Team Olympiad:
+## 13.25. Y Team Olympiad:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/Y
-## 12.26. Z Decoding:
+## 13.26. Z Decoding:
 https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/Z
 
-# 13. Sheet 9 (General medium): 
-## 13.1. A. Problem Name: Drawing Task
+# 14. Sheet 9 (General medium): 
+## 14.1. A. Problem Name: Drawing Task
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/A
 
-## 13.2. B. Problem Name: Arpa’s hard exam and Mehrdad’s naive cheat
+## 14.2. B. Problem Name: Arpa’s hard exam and Mehrdad’s naive cheat
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/B
 
-## 13.3. C. Problem Name: Dragons1
+## 14.3. C. Problem Name: Dragons1
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/C
 
-## 13.4. D. Problem Name: Juicer
+## 14.4. D. Problem Name: Juicer
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/D
 
-## 13.5. E. Problem Name: Keyboard
+## 14.5. E. Problem Name: Keyboard
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/E
 
-## 13.6. F. Problem Name: Puzzles1
+## 14.6. F. Problem Name: Puzzles1
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/F
 
-## 13.7. G. Problem Name: Twins1
+## 14.7. G. Problem Name: Twins1
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/G
 
-## 13.8. H. Problem Name: Launch of Collider
+## 14.8. H. Problem Name: Launch of Collider
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/H
 
-## 13.9. I. Problem Name: Lineland Mail
+## 14.9. I. Problem Name: Lineland Mail
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/I
 
-## 13.10. J. Problem Name: Shaass and Oskols1
+## 14.10. J. Problem Name: Shaass and Oskols1
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/J
 
-## 13.11. K. Problem Name: Stars Drawing (Easy Edition)
+## 14.11. K. Problem Name: Stars Drawing (Easy Edition)
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/K
 
-## 13.12. L. Problem Name: Announcement !
+## 14.12. L. Problem Name: Announcement !
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/L
 
-## 13.13. M. Problem Name: !Palindromes
+## 14.13. M. Problem Name: !Palindromes
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/M
 
-## 13.14. N. Problem Name: Pumbaa And Apples
+## 14.14. N. Problem Name: Pumbaa And Apples
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/N
 
-## 13.15. O. Problem Name: Yaroslav and Permutations1
+## 14.15. O. Problem Name: Yaroslav and Permutations1
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/O
 
-## 13.16. P. Problem Name: Calculating Function
+## 14.16. P. Problem Name: Calculating Function
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/P
 
-## 13.17. Q. Problem Name: Dreamoon and Stairs
+## 14.17. Q. Problem Name: Dreamoon and Stairs
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/Q
 
-## 13.18. R. Problem Name: Ksenia and Pan Scales
+## 14.18. R. Problem Name: Ksenia and Pan Scales
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/R
 
-## 13.19. S. Problem Name: Mahmoud and a Triangle
+## 14.19. S. Problem Name: Mahmoud and a Triangle
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/S
 
-## 13.20. T. Problem Name: Olesya and Rodion
+## 14.20. T. Problem Name: Olesya and Rodion
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/T
 
-## 13.21. U. Problem Name: T-primes1
+## 14.21. U. Problem Name: T-primes1
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/U
 
-## 13.22. V. Problem Name: Balanced Rating Changes
+## 14.22. V. Problem Name: Balanced Rating Changes
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/V
 
-## 13.23. W. Problem Name: Football1
+## 14.23. W. Problem Name: Football1
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/W
 
-## 13.24. X. Problem Name: Mountain Scenery1
+## 14.24. X. Problem Name: Mountain Scenery1
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/X
 
-## 13.25. Y. Problem Name: Polo the Penguin and Segments 1
+## 14.25. Y. Problem Name: Polo the Penguin and Segments 1
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/Y
 
-## 13.26. Z. Problem Name: Fraction
+## 14.26. Z. Problem Name: Fraction
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223207/problem/Z
 
-# 14. Sheet 10 (General Hard): 
-## 14.1. A. Problem Name: Palindromes Replace
+# 15. Sheet 10 (General Hard): 
+## 15.1. A. Problem Name: Palindromes Replace
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/A
 
-## 14.2. B. Problem Name: Delete from the Left
+## 15.2. B. Problem Name: Delete from the Left
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/B
 
-## 14.3. C. Problem Name: Koko And The Transformation
+## 15.3. C. Problem Name: Koko And The Transformation
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/C
 
-## 14.4. D. Problem Name: Hussien and Strings
+## 15.4. D. Problem Name: Hussien and Strings
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/D
 
-## 14.5. E. Problem Name: Construct The Sum
+## 15.5. E. Problem Name: Construct The Sum
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/E
 
-## 14.6. F. Problem Name: Marks
+## 15.6. F. Problem Name: Marks
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/F
 
-## 14.7. G. Problem Name: Smallest Product
+## 15.7. G. Problem Name: Smallest Product
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/G
 
-## 14.8. H. Problem Name: Chewbaсca and Number
+## 15.8. H. Problem Name: Chewbaсca and Number
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/H
 
-## 14.9. I. Problem Name: Coins1
+## 15.9. I. Problem Name: Coins1
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/I
 
-## 14.10. J. Problem Name: Help Vasilisa the Wise 21
+## 15.10. J. Problem Name: Help Vasilisa the Wise 21
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/J
 
-## 14.11. K. Problem Name: Snacktower
+## 15.11. K. Problem Name: Snacktower
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/K
 
-## 14.12. L. Problem Name: Two Squares
+## 15.12. L. Problem Name: Two Squares
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/L
 
-## 14.13. M. Problem Name: Postcard
+## 15.13. M. Problem Name: Postcard
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/M
 
-## 14.14. N. Problem Name: Katryoshka
+## 15.14. N. Problem Name: Katryoshka
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/N
 
-## 14.15. O. Problem Name: Help Koko
+## 15.15. O. Problem Name: Help Koko
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/O
 
-## 14.16. P. Problem Name: No Time for Dragons
+## 15.16. P. Problem Name: No Time for Dragons
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/P
 
-## 14.17. Q. Problem Name: Bulbs
+## 15.17. Q. Problem Name: Bulbs
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/Q
 
-## 14.18. R. Problem Name: Cut Ribbon
+## 15.18. R. Problem Name: Cut Ribbon
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/R
 
-## 14.19. S. Problem Name: DZY Loves Chessboard
+## 15.19. S. Problem Name: DZY Loves Chessboard
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/S
 
-## 14.20. T. Problem Name: Easter Eggs1
+## 15.20. T. Problem Name: Easter Eggs1
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/T
 
-## 14.21. U. Problem Name: From S To T
+## 15.21. U. Problem Name: From S To T
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/U
 
-## 14.22. V. Problem Name: New Password
+## 15.22. V. Problem Name: New Password
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/V
 
-## 14.23. W. Problem Name: Hussien and Arrays 2
+## 15.23. W. Problem Name: Hussien and Arrays 2
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/W
 
-## 14.24. X. Problem Name: Strange Addition1
+## 15.24. X. Problem Name: Strange Addition1
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/X
 
-## 14.25. Y. Problem Name: Spiral
+## 15.25. Y. Problem Name: Spiral
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/Y
 
-## 14.26. Z. Problem Name: Triangle1
+## 15.26. Z. Problem Name: Triangle1
 
 https://codeforces.com/group/MWSDmqGsZm/contest/223340/problem/Z
